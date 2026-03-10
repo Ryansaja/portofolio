@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Andi Andrian — Portfolio IT (Database • Backend • Networking)</title>
+    <meta
+      name="description"
+      content="Portofolio profesional lulusan/mahasiswa IT dengan fokus Database, Backend Development, dan Computer Networking."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Lewati ke konten</a>
+
+    <header class="header">
+      <div class="container header__inner">
+        <div class="brand">
+          <div class="brand__avatar">
+            <img src="./poto%20cv.png" alt="Foto Andi Andrian" loading="lazy" />
+          </div>
+          <div class="brand__meta">
+            <div class="brand__name">Andi Andrian</div>
+            <div class="brand__role">Database • Backend • Networking</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Navigasi utama">
+          <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false">
+            Menu
+          </button>
+          <ul class="nav__list" data-nav-list>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#skills">Keahlian</a></li>
+            <li><a href="#projects">Proyek</a></li>
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="#education">Pendidikan</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="pill">Siap untuk posisi Backend / Database / Network Support</p>
+            <h1 class="hero__title">
+              Membangun sistem yang <span class="accent">rapi, aman,</span> dan mudah dipelihara.
+            </h1>
+            <p class="hero__subtitle">
+              Mahasiswa/Lulusan IT dengan minat utama pada perancangan database, pengembangan REST API
+              di sisi server, serta dasar-dasar konfigurasi dan troubleshooting jaringan.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#projects">Lihat Proyek</a>
+              <a class="btn btn--ghost" href="#contact">Hubungi Saya</a>
+            </div>
+
+            <div class="hero__links" aria-label="Tautan cepat">
+              <a class="link" href="mailto:andilawboy@gmail.com">andilawboy@gmail.com</a>
+              <span class="dot" aria-hidden="true">•</span>
+              <a class="link" href="tel:+6281283104375">+62 812-8310-4375</a>
+              <span class="dot" aria-hidden="true">•</span>
+              <a class="link" href="https://github.com/Ryansaja" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <span class="dot" aria-hidden="true">•</span>
+              <a class="link" href="https://www.linkedin.com/in/username" target="_blank" rel="noreferrer">
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero__card" aria-label="Ringkasan singkat">
+            <div class="card">
+              <div class="card__title">Ringkas</div>
+              <ul class="facts">
+                <li><span class="facts__k">Lokasi</span><span class="facts__v">Semarang, Indonesia</span></li>
+                <li><span class="facts__k">Fokus</span><span class="facts__v">DB • API • Networking</span></li>
+                <li><span class="facts__k">Stack</span><span class="facts__v">Node.js • Express • SQL</span></li>
+                <li><span class="facts__k">Minat</span><span class="facts__v">Optimasi query, desain API, troubleshooting</span></li>
+              </ul>
+              <div class="card__actions">
+                <a class="btn btn--small btn--primary" href="./assets/CV-Andi-Andrian.pdf" download>
+                  Unduh CV
+                </a>
+                <a class="btn btn--small btn--ghost" href="#contact">Kontak</a>
+              </div>
+              <p class="card__note">
+                Catatan: ganti tautan GitHub/LinkedIn dan nama file CV sesuai milik kamu.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Tentang Saya</h2>
+            <p class="section__desc">
+              Saya menikmati pekerjaan yang menuntut ketelitian: merapikan skema database, membuat API yang konsisten,
+              dan memastikan koneksi jaringan berjalan stabil. Saya terbiasa bekerja dengan dokumentasi, checklist,
+              serta pendekatan troubleshooting yang terstruktur.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="panel">
+              <div class="panel__title">Database mindset</div>
+              <p class="panel__text">
+                Mendesain skema yang jelas, menerapkan normalisasi seperlunya, menulis query efisien,
+                dan menjaga integritas data (constraint, indexing, backup).
+              </p>
+            </div>
+            <div class="panel">
+              <div class="panel__title">Backend yang maintainable</div>
+              <p class="panel__text">
+                Membuat REST API dengan struktur rapi, validasi input, error handling konsisten,
+                serta autentikasi/otorisasi dasar sesuai kebutuhan aplikasi.
+              </p>
+            </div>
+            <div class="panel">
+              <div class="panel__title">Networking dasar yang solid</div>
+              <p class="panel__text">
+                Memahami TCP/IP, subnetting dasar, konfigurasi perangkat jaringan sederhana,
+                dan praktik troubleshooting (ping, traceroute, DNS, routing).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--muted">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Keahlian</h2>
+            <p class="section__desc">
+              Keahlian berikut saya gunakan untuk membuat sistem end-to-end: dari data, API, sampai konektivitas.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="panel panel--icon">
+              <div class="panel__title">Database</div>
+              <ul class="list">
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+                <li>Perancangan skema, relasi, constraint</li>
+                <li>Indexing & optimasi query dasar</li>
+                <li>Backup/restore & migration dasar</li>
+              </ul>
+            </div>
+            <div class="panel panel--icon">
+              <div class="panel__title">Backend Development</div>
+              <ul class="list">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>REST API (CRUD, pagination, filter)</li>
+                <li>Auth dasar (JWT/session)</li>
+                <li>Validasi input & error handling</li>
+              </ul>
+            </div>
+            <div class="panel panel--icon">
+              <div class="panel__title">Computer Networking</div>
+              <ul class="list">
+                <li>TCP/IP fundamentals</li>
+                <li>IP addressing & subnetting dasar</li>
+                <li>Konfigurasi LAN/WLAN sederhana</li>
+                <li>DNS/DHCP basics</li>
+                <li>Troubleshooting: ping, traceroute, ipconfig</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Proyek / Pengalaman Proyek</h2>
+            <p class="section__desc">
+              Contoh proyek di bawah bisa kamu sesuaikan dengan tugas kuliah, project pribadi, atau kerja praktik.
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="project card">
+              <div class="project__top">
+                <h3 class="project__title">Sistem Manajemen Database Inventori</h3>
+                <div class="project__tags">
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">SQL</span>
+                  <span class="tag">Indexing</span>
+                </div>
+              </div>
+              <p class="project__desc">
+                Mendesain database untuk inventori (produk, stok, pemasok, transaksi masuk/keluar) dengan constraint,
+                relasi yang jelas, serta query laporan bulanan. Fokus pada integritas data dan performa query dasar.
+              </p>
+              <ul class="bullets">
+                <li>Membuat ERD dan skema ter-normalisasi untuk mengurangi duplikasi data.</li>
+                <li>Menerapkan primary/foreign key, unique constraint, dan index pada kolom yang sering dipakai filter.</li>
+                <li>Menyusun query laporan (stok minimum, pergerakan barang, rekap transaksi).</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="https://github.com/Ryansaja/inventory-db" target="_blank" rel="noreferrer">
+                  Repo GitHub
+                </a>
+                <span class="dot" aria-hidden="true">•</span>
+                <a class="link" href="#" aria-disabled="true">Dokumentasi</a>
+              </div>
+            </article>
+
+            <article class="project card">
+              <div class="project__top">
+                <h3 class="project__title">Backend REST API untuk Aplikasi To-Do / Notes</h3>
+                <div class="project__tags">
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express.js</span>
+                  <span class="tag">REST API</span>
+                </div>
+              </div>
+              <p class="project__desc">
+                Membangun REST API untuk autentikasi user dan manajemen catatan: endpoint CRUD, pagination, pencarian,
+                serta standar response dan error handling agar mudah dipakai frontend/mobile.
+              </p>
+              <ul class="bullets">
+                <li>Mendesain endpoint dan kontrak API (status code, format response, error message konsisten).</li>
+                <li>Validasi input dan sanitasi data untuk mengurangi bug dan risiko data invalid.</li>
+                <li>Menyediakan dokumentasi API (Postman collection / OpenAPI sederhana).</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="https://github.com/Ryansaja/notes-api" target="_blank" rel="noreferrer">
+                  Repo GitHub
+                </a>
+                <span class="dot" aria-hidden="true">•</span>
+                <a class="link" href="#" aria-disabled="true">Demo</a>
+              </div>
+            </article>
+
+            <article class="project card">
+              <div class="project__top">
+                <h3 class="project__title">Simulasi & Konfigurasi Jaringan Kantor Kecil</h3>
+                <div class="project__tags">
+                  <span class="tag">TCP/IP</span>
+                  <span class="tag">Subnetting</span>
+                  <span class="tag">Troubleshooting</span>
+                </div>
+              </div>
+              <p class="project__desc">
+                Merancang topologi jaringan sederhana untuk beberapa divisi, memisahkan segmen jaringan dasar,
+                serta melakukan pengujian konektivitas dan troubleshooting. Dapat dibuat dengan simulator (mis. Packet Tracer)
+                atau perangkat fisik.
+              </p>
+              <ul class="bullets">
+                <li>Menyusun skema IP, subnet, dan gateway untuk tiap segmen.</li>
+                <li>Konfigurasi DHCP/DNS dasar dan uji koneksi antar perangkat.</li>
+                <li>Menangani kasus umum: salah gateway, konflik IP, masalah DNS, kabel/port bermasalah.</li>
+              </ul>
+              <div class="project__links">
+                <a class="link" href="https://github.com/Ryansaja/network-lab" target="_blank" rel="noreferrer">
+                  Repo GitHub
+                </a>
+                <span class="dot" aria-hidden="true">•</span>
+                <a class="link" href="#" aria-disabled="true">Laporan</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="note">
+            <strong>Tip:</strong> Tambahkan 1–2 proyek lagi jika ada, mis. “Monitoring API + logging”, “Database migration & seeding”, atau “VPN/Wi‑Fi setup”.
+          </div>
+        </div>
+      </section>
+
+      <section id="tools" class="section section--muted">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Tools & Teknologi</h2>
+            <p class="section__desc">Tools yang umum saya gunakan saat belajar dan mengerjakan proyek.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="panel">
+              <div class="panel__title">Database & API</div>
+              <ul class="list">
+                <li>pgAdmin / DBeaver</li>
+                <li>MySQL Workbench</li>
+                <li>Postman / Insomnia</li>
+                <li>Swagger/OpenAPI (dasar)</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <div class="panel__title">Development</div>
+              <ul class="list">
+                <li>Git & GitHub</li>
+                <li>VS Code / Cursor</li>
+                <li>Docker (dasar untuk DB/service)</li>
+                <li>Linux command line (dasar)</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <div class="panel__title">Networking</div>
+              <ul class="list">
+                <li>Cisco Packet Tracer (opsional)</li>
+                <li>Wireshark (dasar)</li>
+                <li>ping, tracert, ipconfig</li>
+                <li>Dokumentasi & checklist troubleshooting</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Pendidikan</h2>
+            <p class="section__desc">Ringkasan pendidikan formal yang relevan dengan IT.</p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline__item">
+              <div class="timeline__when">2022 — 2026</div>
+              <div class="timeline__what">
+                <div class="timeline__title">University of Semarang</div>
+                <div class="timeline__desc">S1 Teknik Informatika</div>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__when">2019 — 2022</div>
+              <div class="timeline__what">
+                <div class="timeline__title">SMKN 1 Cianjur</div>
+                <div class="timeline__desc">Teknik Komputer dan Jaringan</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="note">
+            Jika kamu punya sertifikasi (mis. Database, Networking, atau Cloud), tambahkan di sini agar terlihat lebih kuat.
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--muted">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Kontak</h2>
+            <p class="section__desc">
+              Saya terbuka untuk peluang kerja/magang di bidang Database, Backend Development, atau Network Support.
+            </p>
+          </div>
+
+          <div class="contact card">
+            <div class="contact__grid">
+              <div>
+                <div class="contact__label">Email</div>
+                <a class="contact__value" href="mailto:andilawboy@gmail.com">andilawboy@gmail.com</a>
+              </div>
+              <div>
+                <div class="contact__label">Telepon / WhatsApp</div>
+                <a class="contact__value" href="tel:+6281283104375">+62 812-8310-4375</a>
+              </div>
+              <div>
+                <div class="contact__label">GitHub</div>
+                <a class="contact__value" href="https://github.com/Ryansaja" target="_blank" rel="noreferrer">
+                  github.com/Ryansaja
+                </a>
+              </div>
+              <div>
+                <div class="contact__label">Website Portofolio</div>
+                <a class="contact__value" href="https://Ryansaja.github.io/portfolio" target="_blank" rel="noreferrer">
+                  Ryansaja.github.io/portfolio
+                </a>
+              </div>
+            </div>
+            <div class="contact__actions">
+              <a class="btn btn--primary" href="mailto:andilawboy@gmail.com?subject=Kesempatan%20IT%20-%20Portofolio%20Andi%20Andrian">
+                Kirim Email
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/Ryansaja" target="_blank" rel="noreferrer">
+                Lihat GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>© <span data-year></span> Andi Andrian. Dibuat untuk kebutuhan lamaran kerja IT.</div>
+        <div class="footer__right">
+          <a class="link" href="#content">Kembali ke atas</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+  </body>
+</html>
